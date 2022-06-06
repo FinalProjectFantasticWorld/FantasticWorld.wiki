@@ -77,4 +77,4 @@ Add photos from level 3
 
 # Dramatic components
 
-You can read about the dramatic elements of the game here: https://github.com/FinalProjectGame/FantasticWorld/wiki/Dramatic-components
+You can read about the dramatic elements of the game here: https://github.com/FinalProjectFantasticWorld/FantasticWorld/wiki/Dramatic-Components
