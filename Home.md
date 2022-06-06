@@ -3,4 +3,4 @@ For official game's components: [Click here](https://github.com/FinalProjectGame
 
 For dramatic game's components: [Click here](https://github.com/FinalProjectGame/FantasticWorld/wiki/Dramatic-components)
 
-For desgin document (SDD): [Click here](https://github.com/FinalProjectGame/FantasticWorld/wiki/SDD---Design-Document)
+For desgin document (SDD): [Click here](https://github.com/FinalProjectFantasticWorld/FantasticWorld/wiki/Design-Document-(SSD))
