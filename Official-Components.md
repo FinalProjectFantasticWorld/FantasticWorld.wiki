@@ -62,8 +62,10 @@ The world is closed at every stage and during the game the player understands th
 
 ### Level 1
 
-It's very important to finish the level in time!
-![image](https://user-images.githubusercontent.com/57266329/175255095-20ff504f-7222-42d4-9b08-c1b5d2c787fc.png)
+The world is polluted, please help in saving it!.
+Pick up the object and sort them to their correct bin:
+
+![image](https://user-images.githubusercontent.com/57266329/175258262-9aac367e-eca7-4284-bf1e-f077959b9b89.png)
 
 Chase after the child and explain him the importance of maintaining a clean environment:
 ![image](https://user-images.githubusercontent.com/57266329/175255839-8f9214da-efbc-4e89-9c59-0afa71922cd8.png)
@@ -79,6 +81,9 @@ Finish the level successfully:
 
 ![image](https://user-images.githubusercontent.com/57266329/175257786-3ed46558-76d1-4781-920f-d96e551f3af0.png)
 
+
+It's very important to finish the level in time!
+![image](https://user-images.githubusercontent.com/57266329/175255095-20ff504f-7222-42d4-9b08-c1b5d2c787fc.png)
 
 
 ### Level 2
