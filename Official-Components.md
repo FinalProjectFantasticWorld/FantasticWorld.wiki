@@ -88,7 +88,23 @@ It's very important to finish the level in time!
 
 ### Level 2
 
-Add photos from level 2
+Not only in land, but in the sea we need to check for garbage that people throw away:
+
+![image](https://user-images.githubusercontent.com/57266329/175259165-79c0d555-c415-49c9-9d55-669f3f4723cc.png)
+
+
+The fish may die, so you need to be quick:
+
+![image](https://user-images.githubusercontent.com/57266329/175259357-bc2f6f7e-cdf1-47f9-99d3-5b0a072616aa.png)
+
+![image](https://user-images.githubusercontent.com/57266329/175259696-0fec9303-cffb-4194-8cef-b1da639f0c1d.png)
+
+![image](https://user-images.githubusercontent.com/57266329/175259872-a93015db-7d17-40b6-a6af-709fc50bc022.png)
+
+![image](https://user-images.githubusercontent.com/57266329/175259949-0d4e7db3-f635-49e7-bb74-2a4616a8d443.png)
+
+![image](https://user-images.githubusercontent.com/57266329/175260088-c9c156ee-cfa4-4380-b883-110e69ad953a.png)
+
 
 ### Level 3
 
