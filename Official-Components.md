@@ -140,6 +140,9 @@ When done, you have finished the game 🥇
 
 If you are having troubles buy upgrades from the shop to make your gameplay easier:
 
+![image](https://user-images.githubusercontent.com/57266329/175267825-52446730-0880-4c1a-8c52-ed091ef2a328.png)
+
+
 ![image](https://user-images.githubusercontent.com/57266329/175263305-d578ab22-be5f-48d9-81e5-e66eaad29580.png)
 
 
