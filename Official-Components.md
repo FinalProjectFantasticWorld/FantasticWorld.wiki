@@ -72,6 +72,7 @@ Chase after the child and explain him the importance of maintaining a clean envi
 ![image](https://user-images.githubusercontent.com/57266329/175256549-e1c2e021-be07-41b7-a8c2-9ef2020a60ad.png)
 
 Once the child understood, he will be more responsible for his actions:
+
 ![image](https://user-images.githubusercontent.com/57266329/175256774-d2389d8f-519d-41d2-90e7-cbd317237158.png)
 
 
