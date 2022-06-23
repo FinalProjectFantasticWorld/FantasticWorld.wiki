@@ -62,7 +62,9 @@ The world is closed at every stage and during the game the player understands th
 
 ### Level 1
 
-Add photos from level 1
+It's very important to finish the level in time!
+![image](https://user-images.githubusercontent.com/57266329/175255095-20ff504f-7222-42d4-9b08-c1b5d2c787fc.png)
+
 
 
 ### Level 2
