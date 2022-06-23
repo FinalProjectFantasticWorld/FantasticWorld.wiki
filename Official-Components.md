@@ -75,6 +75,10 @@ Once the child understood, he will be more responsible for his actions:
 
 ![image](https://user-images.githubusercontent.com/57266329/175256774-d2389d8f-519d-41d2-90e7-cbd317237158.png)
 
+Finish the level successfully:
+
+![image](https://user-images.githubusercontent.com/57266329/175257786-3ed46558-76d1-4781-920f-d96e551f3af0.png)
+
 
 
 ### Level 2
