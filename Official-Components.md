@@ -124,6 +124,20 @@ Talk to the child and tell him to stop burning trees:
 
 ![image](https://user-images.githubusercontent.com/57266329/175261135-8e9bf583-b12a-488a-8c38-5a438dc56d13.png)
 
+![image](https://user-images.githubusercontent.com/57266329/175262043-973c3015-e2f3-44ea-8f13-d2e01c2765fe.png)
+
+When you have run out of ammo, fill the water from the well:
+
+![image](https://user-images.githubusercontent.com/57266329/175262222-6e8482c1-6835-49fe-893f-a77a29c7903f.png)
+
+Notice the fires have timer:
+
+![image](https://user-images.githubusercontent.com/57266329/175262313-89acbee3-9279-4625-a0e0-200112f61c57.png)
+
+When done, you have finished the game 🥇 
+
+![image](https://user-images.githubusercontent.com/57266329/175262555-ae23cbcf-deee-4049-a227-e85fdc5f83a3.png)
+
 
 
 
