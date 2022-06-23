@@ -108,7 +108,22 @@ The fish may die, so you need to be quick:
 
 ### Level 3
 
-Add photos from level 3
+Fires are a major cause for forests destruction, the child needs to turn them off:
+
+![image](https://user-images.githubusercontent.com/57266329/175260574-541574e3-be56-4978-9e0f-2e5aa1b667f5.png)
+
+![image](https://user-images.githubusercontent.com/57266329/175260636-c400a3e3-03de-473a-bd8d-8385378b20dd.png)
+
+Be careful - don't get too close!
+
+![image](https://user-images.githubusercontent.com/57266329/175260858-0e3f41a6-56fc-45c8-b519-a7f811b414d4.png)
+
+Talk to the child and tell him to stop burning trees:
+
+![image](https://user-images.githubusercontent.com/57266329/175261055-9eb1610a-0abc-4e53-98a1-624f0a329942.png)
+
+![image](https://user-images.githubusercontent.com/57266329/175261135-8e9bf583-b12a-488a-8c38-5a438dc56d13.png)
+
 
 
 
