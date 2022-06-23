@@ -65,6 +65,15 @@ The world is closed at every stage and during the game the player understands th
 It's very important to finish the level in time!
 ![image](https://user-images.githubusercontent.com/57266329/175255095-20ff504f-7222-42d4-9b08-c1b5d2c787fc.png)
 
+Chase after the child and explain him the importance of maintaining a clean environment:
+![image](https://user-images.githubusercontent.com/57266329/175255839-8f9214da-efbc-4e89-9c59-0afa71922cd8.png)
+![image](https://user-images.githubusercontent.com/57266329/175256372-ee3294ab-f233-45fe-921d-98b1615962cf.png)
+![image](https://user-images.githubusercontent.com/57266329/175256480-f2a1b82e-73d3-4d8f-8801-a435d2a9e865.png)
+![image](https://user-images.githubusercontent.com/57266329/175256549-e1c2e021-be07-41b7-a8c2-9ef2020a60ad.png)
+
+Once the child understood, he will be more responsible for his actions:
+![image](https://user-images.githubusercontent.com/57266329/175256774-d2389d8f-519d-41d2-90e7-cbd317237158.png)
+
 
 
 ### Level 2
