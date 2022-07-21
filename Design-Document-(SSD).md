@@ -33,8 +33,9 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | SimpleSampleCharacterControl | Displacement and animation of the actor. |
 | LookX | Rotate the player with the mouse only horizontally.|
+| LookY | Rotate the player with the mouse only vertically.|
 | TakeObject | Collision test with an object and collect it, then the corresponding bin for that object is marked as "open". Also checks for a collision with a tin - the object to be placed in the same tin will disappear from the side square and a point will be added to the player's cumulative score. |
-| CursorHider | The function of this script is to hide the mouse from the screen while the player is playing.|
+| CursorHiderStart | The function of this script is to hide the mouse from the screen while the player is playing.|
 
 
 
