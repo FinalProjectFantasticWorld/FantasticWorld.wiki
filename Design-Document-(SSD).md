@@ -65,8 +65,13 @@ Supercyan Character Pack Free Sample
 
 | Script name| Description
 --- | --- |
-| RecycleBin| Describes the tin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
+| RecycleBin| Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
 
+* We will describe the scripts of the recycle bin manager object:</u>
+
+| Script name| Description
+--- | --- |
+| RecycleBin| Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
 
 * We will describe the script that the game time object has (Timer Game):</u>
 
