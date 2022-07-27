@@ -67,6 +67,13 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | RecycleBin| Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
 
+* Sea Level:</b></u>
+| Script name| Description
+--- | --- |
+| Buoyancy| Makes the object floating above the sea|
+
+
+
 * We will describe the scripts of the recycle bin manager:</u>
 
 | Script name| Description
