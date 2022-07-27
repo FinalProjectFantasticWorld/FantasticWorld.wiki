@@ -38,6 +38,11 @@ Supercyan Character Pack Free Sample
 | CursorHiderStart | The function of this script is to hide the mouse from the screen while the player is playing.|
 
 
+### Generic scripts
+
+| Script name| Description
+--- | --- |
+| AddCoins| Adding coins according to the current amount the player has been earning. |
 
 * We will describe the script that a computer player has /NPC – (Child):</u>
 
