@@ -45,6 +45,7 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | Patroller| The child travels the world - free walking/movement in the field of play |
 | Rotator| Rotates its object between angular bounds  |
+| Runner| Runs away from the player  |
 | Enemy Controller| Controls the child's situations |
 | ChildThrowsObjects| The child is throwing garbage accross the map |
 | PlayFunctionChatChild| After talking with the child, he stops throwing anymore garbage. |
