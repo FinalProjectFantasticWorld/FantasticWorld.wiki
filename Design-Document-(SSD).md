@@ -46,6 +46,7 @@ Supercyan Character Pack Free Sample
 | Patroller| The child travels the world - free walking/movement in the field of play |
 | Rotator| The child walks around the place |
 | Enemy Controller| Controls the child's situations |
+| ChildThrowsObjects| The child is throwing garbage accross the map |
 
 * We will describe the script that a waste object has (Garbage):</u>
 
