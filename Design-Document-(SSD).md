@@ -67,6 +67,33 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | RecycleBin| Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
 
+* We will describe the scripts of the recycle bin manager:</u>
+
+| Script name| Description
+--- | --- |
+| RecycleBinManager| Contains the information of opened recycle bin (the one we want to put the object into) |
+
+* We will describe the script that the game time object has (Timer Game):</u>
+
+| Script name| Description
+--- | --- |
+| TimerGame| A stopwatch that appears to the player. Defines the time a player has to go through the stage.|
+
+
+* We will describe the script that the object has "stores all objects" (CollectAllTheObjects):
+
+| Script name| Description
+--- | --- |
+| CollectAllTheObjects | Checks if there are no more objects left in the game. If not left - the player moves on to the next stage |
+
+
+* We will describe the script that the "Main Menu" object has (MainMenu):</u>
+
+| Script name| Description
+--- | --- |
+| MainMenu | Opening the login screen and displaying the buttons. You can select one of the options using the keyboard
+
+
 ### ![#1589F0](https://via.placeholder.com/15/1589F0/1589F0.png) `Sea Level`
 -----------------------------------------------------------------------------
 | Script name| Description
@@ -96,31 +123,6 @@ Supercyan Character Pack Free Sample
 -----------------------------------------------------------------------------
 
 
-* We will describe the scripts of the recycle bin manager:</u>
-
-| Script name| Description
---- | --- |
-| RecycleBinManager| Contains the information of opened recycle bin (the one we want to put the object into) |
-
-* We will describe the script that the game time object has (Timer Game):</u>
-
-| Script name| Description
---- | --- |
-| TimerGame| A stopwatch that appears to the player. Defines the time a player has to go through the stage.|
-
-
-* We will describe the script that the object has "stores all objects" (CollectAllTheObjects):
-
-| Script name| Description
---- | --- |
-| CollectAllTheObjects | Checks if there are no more objects left in the game. If not left - the player moves on to the next stage |
-
-
-* We will describe the script that the "Main Menu" object has (MainMenu):</u>
-
-| Script name| Description
---- | --- |
-| MainMenu | Opening the login screen and displaying the buttons. You can select one of the options using the keyboard
 
 
 
