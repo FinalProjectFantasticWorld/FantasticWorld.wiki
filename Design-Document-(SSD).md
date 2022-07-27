@@ -59,6 +59,7 @@ Supercyan Character Pack Free Sample
 | AnimationController| Containing all animation's possibilites (it's a general animation). |
 | Chat| Dialog between the player to the NPC. Once it's over, the play function is activated |
 | ChatContentMessages| Specific dialog between a player and NPC, also we can see at a given message who is talking. |
+| ChatInterface| Contains the next message and an option to exit the chat |
 
 * We will describe the script that a waste object has (Garbage):</u>
 
