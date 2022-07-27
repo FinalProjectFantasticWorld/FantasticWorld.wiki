@@ -91,7 +91,11 @@ Supercyan Character Pack Free Sample
 
 | Script name| Description
 --- | --- |
-| MainMenu | Opening the login screen and displaying the buttons. You can select one of the options using the keyboard
+| MainMenu | Opening the login screen and displaying the buttons. You can select one of the options using the keyboard |
+
+| Script name| Description
+--- | --- |
+| Skills| Activating skills |
 
 
 ### ![#1589F0](https://via.placeholder.com/15/1589F0/1589F0.png) `Sea Level`
