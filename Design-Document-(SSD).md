@@ -89,6 +89,10 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | FishingRodUI| Changing the color to green/white relying on which button is pressed/released.|
 
+| Script name| Description
+--- | --- |
+| Statistics| Level's statistics, for example how many floating objects are currently above the sea.|
+
 -----------------------------------------------------------------------------
 
 
