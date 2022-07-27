@@ -101,6 +101,10 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | Skill| Containing information on which skills exist (timer, speed boost) |
 
+| Script name| Description
+--- | --- |
+| VisibleSkills| The player can see during the game which skills he has bought (available to use) |
+
 
 ### ![#1589F0](https://via.placeholder.com/15/1589F0/1589F0.png) `Sea Level`
 -----------------------------------------------------------------------------
