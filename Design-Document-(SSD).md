@@ -95,7 +95,11 @@ Supercyan Character Pack Free Sample
 
 | Script name| Description
 --- | --- |
-| Skills| Activating skills |
+| Skills| Activating skill according to player's choice |
+
+| Script name| Description
+--- | --- |
+| Skill| Containing information on which skills exist (timer, speed boost) |
 
 
 ### ![#1589F0](https://via.placeholder.com/15/1589F0/1589F0.png) `Sea Level`
