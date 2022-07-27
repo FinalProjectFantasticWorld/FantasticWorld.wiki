@@ -93,6 +93,8 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | MainMenu | Opening the login screen and displaying the buttons. You can select one of the options using the keyboard |
 
+## **Skills**
+
 | Script name| Description
 --- | --- |
 | Skills| Activating skill according to player's choice |
