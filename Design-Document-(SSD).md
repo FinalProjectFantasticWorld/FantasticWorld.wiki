@@ -57,6 +57,7 @@ Supercyan Character Pack Free Sample
 | PlayFunctionChatChild| After talking with the child, he stops throwing anymore garbage. |
 | PointsRadiusFollowPlayer| The child is moving according to radius's points, which affects the runner algorithm |
 | AnimationController| Containing all animation's possibilites (it's a general animation). |
+| Chat| Dialog between the player to the NPC. Once it's over, the play function is activated |
 
 * We will describe the script that a waste object has (Garbage):</u>
 
