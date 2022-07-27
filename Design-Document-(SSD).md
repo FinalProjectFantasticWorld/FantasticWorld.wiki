@@ -47,6 +47,7 @@ Supercyan Character Pack Free Sample
 | Rotator| The child walks around the place |
 | Enemy Controller| Controls the child's situations |
 | ChildThrowsObjects| The child is throwing garbage accross the map |
+| PlayFunctionChatChild| After talking with the child, he stops throwing anymore garbage. |
 
 * We will describe the script that a waste object has (Garbage):</u>
 
