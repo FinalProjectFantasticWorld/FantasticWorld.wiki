@@ -75,7 +75,7 @@ Supercyan Character Pack Free Sample
 
 | Script name| Description
 --- | --- |
-| FishingRod| Makes the object floating above the sea|
+| CircleRod| Helps the player to collect garbage from the sea|
 
 
 
