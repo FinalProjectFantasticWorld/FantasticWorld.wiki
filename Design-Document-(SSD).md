@@ -67,7 +67,7 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | RecycleBin| Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
 
-### <span style="color:blue;">Sea Level</span>
+### ![#1589F0](https://via.placeholder.com/15/1589F0/1589F0.png) `Sea Level`
 
 | Script name| Description
 --- | --- |
