@@ -85,6 +85,10 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | FishCollisionObject| The fish ate a garbage from the sea.|
 
+| Script name| Description
+--- | --- |
+| FishingRodUI| Changing the color to green/white relying on which button is pressed/released.|
+
 
 
 * We will describe the scripts of the recycle bin manager:</u>
