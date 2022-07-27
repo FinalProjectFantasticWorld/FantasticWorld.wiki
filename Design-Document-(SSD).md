@@ -58,6 +58,7 @@ Supercyan Character Pack Free Sample
 | PointsRadiusFollowPlayer| The child is moving according to radius's points, which affects the runner algorithm |
 | AnimationController| Containing all animation's possibilites (it's a general animation). |
 | Chat| Dialog between the player to the NPC. Once it's over, the play function is activated |
+| ChatContentMessages| Specific dialog between a player and NPC, also we can see at a given message who is talking. |
 
 * We will describe the script that a waste object has (Garbage):</u>
 
