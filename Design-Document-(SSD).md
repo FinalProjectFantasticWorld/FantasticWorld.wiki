@@ -48,6 +48,7 @@ Supercyan Character Pack Free Sample
 | Enemy Controller| Controls the child's situations |
 | ChildThrowsObjects| The child is throwing garbage accross the map |
 | PlayFunctionChatChild| After talking with the child, he stops throwing anymore garbage. |
+| PointsRadiusFollowPlayer| The child is moving according to radius's points, which affects the runner algorithm |
 
 * We will describe the script that a waste object has (Garbage):</u>
 
