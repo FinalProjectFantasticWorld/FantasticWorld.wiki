@@ -83,7 +83,7 @@ Supercyan Character Pack Free Sample
 
 | Script name| Description
 --- | --- |
-| FishCollisionObject| If the player is "drowning", the player returns to the main scene of the game, where he can choose which level to play.|
+| FishCollisionObject| The fish ate a garbage from the sea.|
 
 
 
