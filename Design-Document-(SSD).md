@@ -29,6 +29,8 @@ Supercyan Character Pack Free Sample
 ## Code structure:
 * We will describe the different scripts that the player has
 
+### Generic scripts
+
 | Script name| Description
 --- | --- |
 | SimpleSampleCharacterControl | Displacement and animation of the actor. |
@@ -38,11 +40,10 @@ Supercyan Character Pack Free Sample
 | CursorHiderStart | The function of this script is to hide the mouse from the screen while the player is playing.|
 
 
-### Generic scripts
-
 | Script name| Description
 --- | --- |
 | AddCoins| Adding coins according to the current amount the player has been earning. |
+
 
 * We will describe the script that a computer player has /NPC – (Child):</u>
 
@@ -55,6 +56,7 @@ Supercyan Character Pack Free Sample
 | ChildThrowsObjects| The child is throwing garbage accross the map |
 | PlayFunctionChatChild| After talking with the child, he stops throwing anymore garbage. |
 | PointsRadiusFollowPlayer| The child is moving according to radius's points, which affects the runner algorithm |
+| AnimationController| Containing all animation's possibilites (it's a general animation). |
 
 * We will describe the script that a waste object has (Garbage):</u>
 
