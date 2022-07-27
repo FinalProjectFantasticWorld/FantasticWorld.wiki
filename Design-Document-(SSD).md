@@ -77,6 +77,10 @@ Supercyan Character Pack Free Sample
 --- | --- |
 | CircleRod| Helps the player to collect garbage from the sea|
 
+| Script name| Description
+--- | --- |
+| FallToWater| If the player is "drowning", the player returns to the main scene of the game, where he can choose which level to play.|
+
 
 
 * We will describe the scripts of the recycle bin manager:</u>
