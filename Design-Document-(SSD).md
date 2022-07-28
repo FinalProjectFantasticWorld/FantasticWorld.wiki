@@ -70,7 +70,13 @@ Supercyan Character Pack Free Sample
 | LookAtPlayer| The player's POV|
 | LoseGame| What happens when you lose/win game|
 | OnHand| Responsible to change the image GUI wheather the player holds an object (the image's object) or not (changing to "empty")|
+-----------------------------------------------------------------------------
 
+### Interface
+
+| Script name| Description
+--- | --- |
+| PatrollerInterface| Has 2 functions: SelectNewTarget and FaceDestination |
 -----------------------------------------------------------------------------
 
 
