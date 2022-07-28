@@ -39,11 +39,6 @@ Supercyan Character Pack Free Sample
 | TakeObject | Collision test with an object and collect it, then the corresponding bin for that object is marked as "open". Also checks for a collision with a tin - the object to be placed in the same tin will disappear from the side square and a point will be added to the player's cumulative score. |
 | CursorHiderStart | The function of this script is to hide the mouse from the screen while the player is playing.|
 | AddCoins| Adding coins according to the current amount the player has been earning. |
-
-### NPC – (Child/Fisherman) scripts:</u>
-
-| Script name | Description
---- | --- |
 | Patroller| The child travels the world - free walking/movement in the field of play |
 | Rotator| Rotates its object between angular bounds  |
 | Runner| Runs away from the player  |
@@ -63,33 +58,15 @@ Supercyan Character Pack Free Sample
 | TimerGame| A stopwatch that appears to the player. Defines the time a player has to go through the stage.|
 | CollectAllTheObjects | Checks if there are no more objects left in the game. If not left - the player moves on to the next stage |
 | MainMenu | Opening the login screen and displaying the buttons. You can select one of the options using the keyboard |
-
-### Skills
-
-| Script name| Description
---- | --- |
 | Skills| Activating skill according to player's choice |
 | Skill| Containing information on which skills exist (timer, speed boost) |
 | VisibleSkills| The player can see during the game which skills he has bought (available to use) |
-
-
-### ![#1589F0](https://via.placeholder.com/15/1589F0/1589F0.png) `Sea Level`
------------------------------------------------------------------------------
-| Script name| Description
---- | --- |
 | Buoyancy| Makes the object floating above the sea|
 | CircleRod| Helps the player to collect garbage from the sea|
 | FallToWater| If the player is "drowning", the player returns to the main scene of the game, where he can choose which level to play.|
 | FishCollisionObject| The fish ate a garbage from the sea.|
 | FishingRodUI| Changing the color to green/white relying on which button is pressed/released.|
 | Statistics| Level's statistics, for example how many floating objects are currently above the sea.|
-
------------------------------------------------------------------------------
-
-### ![#c5f015](https://via.placeholder.com/15/c5f015/c5f015.png) `Forest Level`
------------------------------------------------------------------------------
-| Script name| Description
---- | --- |
 | LookAtPlayer| The player's POV|
 
 -----------------------------------------------------------------------------
