@@ -119,7 +119,7 @@ Supercyan Character Pack Free Sample
 -----------------------------------------------------------------------------
 
 
-## Division into files
+## Division to folders
 
  | Folder| Scripts inside the folder
 --- | --- |
@@ -139,11 +139,10 @@ Supercyan Character Pack Free Sample
 | TutorialGame| DistanceArrow, HelpMessage, Oscillator, TutorialGame, TutorialModel|
 
 ## Main departments:
-* RecycleBin
-* TakeObject
-* SimpleSampleCharacterControl
-* TypeObject
-* TimerGame
+* Levels
+* MainGame
+* MainMenu
+* TutorialGame
 
 # Division of roles:
 
