@@ -49,7 +49,6 @@ Supercyan Character Pack Free Sample
 | AnimationController| Containing all animation's possibilites (it's a general animation). |
 | Chat| Dialog between the player to the NPC. Once it's over, the play function is activated |
 | ChatContentMessages| Specific dialog between a player and NPC, also we can see at a given message who is talking. |
-| ChatInterface| Contains the next message and an option to exit the chat |
 | Conversation| Contains several dialogs |
 | TypeObject| Defines the type of waste|
 | GameController| Defines everything related to game loading: Restart, next level, exit, etc. |
@@ -79,6 +78,7 @@ Supercyan Character Pack Free Sample
 | Script name| Description
 --- | --- |
 | PatrollerInterface| Has 2 functions: SelectNewTarget and FaceDestination |
+| ChatInterface| Contains the next message and an option to exit the chat |
 -----------------------------------------------------------------------------
 
 ### Our Design Pattern
