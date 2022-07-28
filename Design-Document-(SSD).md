@@ -53,6 +53,7 @@ Supercyan Character Pack Free Sample
 | Conversation| Contains several dialogs |
 | PlayFunctionChatFisherMan| After talking with Jason the fisherman, the player will be teleported to the boat. If the player finished cleaning the sea, the level will be successfully done; if not - he gets a chance to restart |
 | PlayFunctionChatFisherManBoat| The function is being activated only after the dialog is over. |
+| PlayFunctionChatWell| After talking to the well, the ammo is stacked/refilled. |
 | TypeObject| Defines the type of waste|
 | GameController| Defines everything related to game loading: Restart, next level, exit, etc. |
 | RecycleBin| Recycle bin object; Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
