@@ -81,6 +81,10 @@ Supercyan Character Pack Free Sample
 | OptionsGamePlay| Enable the player to change settings of audio and mouse's sensitivity|
 | TimerGame| In each level there is different time limit respectively|
 | AimWaterGun| The sight is shown to the player in order to aim to the fire. |
+| CollisionFire| If the player accidently touches the fire, it's game over|
+| Shooter| The script for the player's water gun (enables to shoot on fires)|
+| TurnOff| How many lives are left for the fire till it's completely turned off.|
+| TurnOffFire| The fire's timer|
 -----------------------------------------------------------------------------
 
 ### Interface
