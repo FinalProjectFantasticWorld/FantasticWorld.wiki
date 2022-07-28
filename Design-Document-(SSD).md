@@ -162,7 +162,7 @@ Supercyan Character Pack Free Sample
 
 
 ## Division into files
-*
+
  | folder| Scripts inside the folder
 --- | --- |
 | NPC| SimpleSampleCharacterControl, LookX, TakeObject, CursorHider |
