@@ -40,7 +40,7 @@ Supercyan Character Pack Free Sample
 | CursorHiderStart | The function of this script is to hide the mouse from the screen while the player is playing.|
 | AddCoins| Adding coins according to the current amount the player has been earning. |
 
-* NPC – (Child/Fisherman) scripts:</u>
+### NPC – (Child/Fisherman) scripts:</u>
 
 | Script name | Description
 --- | --- |
@@ -64,7 +64,7 @@ Supercyan Character Pack Free Sample
 | CollectAllTheObjects | Checks if there are no more objects left in the game. If not left - the player moves on to the next stage |
 | MainMenu | Opening the login screen and displaying the buttons. You can select one of the options using the keyboard |
 
-## **Skills**
+### Skills
 
 | Script name| Description
 --- | --- |
