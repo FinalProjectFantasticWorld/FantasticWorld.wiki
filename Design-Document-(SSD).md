@@ -80,6 +80,12 @@ Supercyan Character Pack Free Sample
 | PatrollerInterface| Has 2 functions: SelectNewTarget and FaceDestination |
 -----------------------------------------------------------------------------
 
+### Our Design Pattern
+
+| Script name| Description
+--- | --- |
+| SingletonByName| Singleton design pattern |
+-----------------------------------------------------------------------------
 
 
 ## Division into files
