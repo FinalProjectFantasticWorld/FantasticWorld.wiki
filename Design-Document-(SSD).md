@@ -68,6 +68,8 @@ Supercyan Character Pack Free Sample
 | FishingRodUI| Changing the color to green/white relying on which button is pressed/released.|
 | Statistics| Level's statistics, for example how many floating objects are currently above the sea.|
 | LookAtPlayer| The player's POV|
+| LoseGame| What happens when you lose/win game|
+| OnHand| Responsible to change the image GUI wheather the player holds an object (the image's object) or not (changing to "empty")|
 
 -----------------------------------------------------------------------------
 
@@ -75,7 +77,7 @@ Supercyan Character Pack Free Sample
 
 ## Division into files
 
- | folder| Scripts inside the folder
+ | Folder| Scripts inside the folder
 --- | --- |
 | NPC| SimpleSampleCharacterControl, LookX, TakeObject, CursorHider |
 | Objects| TypeObject |
