@@ -78,6 +78,7 @@ Supercyan Character Pack Free Sample
 | CollectAllTheObjects| This script checks wheather there are anymore objects to collect; if not - the player finishes the current stage he's at successfully.|
 | Menu| Once the menu (settings) is opened, the cursor becomes visible and the game is paused. There is also an option to remove the cursor and continuing the game|
 | OpenMenu| Opens the menu (settings) by pressing "Enter" button|
+| OptionsGamePlay| Enable the player to change settings of audio and mouse's sensitivity|
 -----------------------------------------------------------------------------
 
 ### Interface
