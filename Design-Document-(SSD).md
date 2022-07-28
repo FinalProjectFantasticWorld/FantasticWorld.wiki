@@ -78,25 +78,10 @@ Supercyan Character Pack Free Sample
 | Script name| Description
 --- | --- |
 | Buoyancy| Makes the object floating above the sea|
-
-| Script name| Description
---- | --- |
 | CircleRod| Helps the player to collect garbage from the sea|
-
-| Script name| Description
---- | --- |
 | FallToWater| If the player is "drowning", the player returns to the main scene of the game, where he can choose which level to play.|
-
-| Script name| Description
---- | --- |
 | FishCollisionObject| The fish ate a garbage from the sea.|
-
-| Script name| Description
---- | --- |
 | FishingRodUI| Changing the color to green/white relying on which button is pressed/released.|
-
-| Script name| Description
---- | --- |
 | Statistics| Level's statistics, for example how many floating objects are currently above the sea.|
 
 -----------------------------------------------------------------------------
