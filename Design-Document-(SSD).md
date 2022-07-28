@@ -44,6 +44,7 @@ Supercyan Character Pack Free Sample
 | Runner| Runs away from the player  |
 | Enemy Controller| Controls the child's situations |
 | ChildThrowsObjects| The child is throwing garbage accross the map |
+| PlayFunctionChat| We **inherit **from this script in order to implement FunctionChat script|
 | PlayFunctionChatChild| After talking with the child, he stops throwing anymore garbage. |
 | PointsRadiusFollowPlayer| The child is moving according to radius's points, which affects the runner algorithm |
 | AnimationController| Containing all animation's possibilites (it's a general animation). |
