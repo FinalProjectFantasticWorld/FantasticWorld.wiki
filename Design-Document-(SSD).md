@@ -50,6 +50,7 @@ Supercyan Character Pack Free Sample
 | Chat| Dialog between the player to the NPC. Once it's over, the play function is activated |
 | ChatContentMessages| Specific dialog between a player and NPC, also we can see at a given message who is talking. |
 | Conversation| Contains several dialogs |
+| PlayFunctionChatFisherMan| After talking with Jason the fisherman, the player will be teleported to the boat. If the player finished cleaning the sea, the level will be successfully done; if not - he gets a chance to restart |
 | TypeObject| Defines the type of waste|
 | GameController| Defines everything related to game loading: Restart, next level, exit, etc. |
 | RecycleBin| Recycle bin object; Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
