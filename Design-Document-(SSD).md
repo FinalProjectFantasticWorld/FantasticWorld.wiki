@@ -96,6 +96,7 @@ Supercyan Character Pack Free Sample
 | TutorialModel| Contains all the relevant details in tutorial such as Collision, if it's NPC, text's message...|
 | Oscillator| This scripts makes the arrow to float up and down (by basic trigonometry)|
 | DistanceArrow| Checks if the player has reached the destination. If yes - number of arrows is reduced by 1|
+| Shop| Enables purchases for the player according to the price, and cummulative amount of coins the player has earned|
 -----------------------------------------------------------------------------
 
 ### Interface
