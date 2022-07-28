@@ -79,6 +79,8 @@ Supercyan Character Pack Free Sample
 | Menu| Once the menu (settings) is opened, the cursor becomes visible and the game is paused. There is also an option to remove the cursor and continuing the game|
 | OpenMenu| Opens the menu (settings) by pressing "Enter" button|
 | OptionsGamePlay| Enable the player to change settings of audio and mouse's sensitivity|
+| TimerGame| In each level there is different time limit respectively|
+| AimWaterGun| The sight is shown to the player in order to aim to the fire. |
 -----------------------------------------------------------------------------
 
 ### Interface
