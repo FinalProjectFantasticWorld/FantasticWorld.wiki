@@ -85,6 +85,9 @@ Supercyan Character Pack Free Sample
 | Shooter| The script for the player's water gun (enables to shoot on fires)|
 | TurnOff| How many lives are left for the fire till it's completely turned off.|
 | TurnOffFire| The fire's timer|
+| Well| The fire's timer|
+| AudioManager| Manages the audio files for each level in the game|
+| Sound| A sound's module - contains the options to play the audio file in loops, adding effects like stereo, etc.|
 -----------------------------------------------------------------------------
 
 ### Interface
