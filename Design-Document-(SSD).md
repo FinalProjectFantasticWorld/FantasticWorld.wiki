@@ -71,6 +71,7 @@ Supercyan Character Pack Free Sample
 | LoseGame| What happens when you lose/win game|
 | OnHand| Responsible to change the image GUI wheather the player holds an object (the image's object) or not (changing to "empty")|
 | PatrollerRegular| Gives an option for NPC to patroll across the map|
+| TalkToSomeone| The player is able to talk with the NPC and start dialog with him|
 -----------------------------------------------------------------------------
 
 ### Interface
