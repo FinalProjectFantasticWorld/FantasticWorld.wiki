@@ -92,7 +92,8 @@ Supercyan Character Pack Free Sample
 | LevelSelection| The player can play only the levels he has unlocked (finished successfully)|
 | NextLevel| Moves the player to the next level according to level's name|
 | OpenButton| Opens the shop|
-| TutorialGame| Changing the arrow's location and by that explains how to play the current level.|
+| TutorialGame| Changing the arrow's location and by that explains how to play the current level. Uses an array of TutorialModel|
+| TutorialModel| Contains all the relevant details in tutorial such as Collision, if it's NPC, text's message...|
 -----------------------------------------------------------------------------
 
 ### Interface
