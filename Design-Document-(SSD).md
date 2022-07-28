@@ -123,10 +123,20 @@ Supercyan Character Pack Free Sample
 
  | Folder| Scripts inside the folder
 --- | --- |
-| NPC| SimpleSampleCharacterControl, LookX, TakeObject, CursorHider |
-| Objects| TypeObject |
-| GameController | GameController, MainMenu, TimerGame, CollectAllTheObjects |
-| RecycleBin| RecycleBin |
+| Levels -> AudioManager| AudioManager, Sound |
+| Levels -> ForestLevel| AimWaterGun, CollisionFire, TurnOff, TurnOffFire |
+| Levels -> GameManager| CollectAllTheObjects, Menu, MenuGamePlay, OpenMenu, OptionsGamePlay, TimerGame |
+| Levels -> Generic| AddCoins, AnimationController, Chat, ChatContentMessages, ChatMessages, ChatInterface, Conversation, DontDestroyObject, LookAtPlayer, LoseGame, ManageTextScene, MiniMapFollowCamera, OnHand, PatrollerInterface, PatrollerRegular, PlayFunctionChat, SingletonByName, SpritePickUp, TalkToSomeone|
+| Levels -> NPC -> Child| ChildThrowObjects, EnemeyController3, PlayFunctionChatChild, PointsRadiusFollowPlayer, RadiusWatcher, Rotator, Runner |
+| Levels -> NPC -> Child -> UI| Target |
+| Levels -> Objects| TypeObject |
+| Levels -> Player| CollectObject, CursorHider, CursorHiderStart, LookX, LookY, MoveOnY, SimpleSampleCharacterControl, TakeObject|
+| Levels -> RecycleBin| RecycleBin, RecycleBinManager |
+| Levels -> SeaLevel| buoyancy, DropFishingRod, FallToWater, FishCollisonObject, FishingRodUI, Statistics |
+| Levels -> Skills| Skill, Skills, VisibleSkills |
+| MainGame| AudioSensitivityMouse, LevelSelection, NextLevel, OpenButton |
+| MainGame -> Shop| Shop, ShopItem |
+| TutorialGame| DistanceArrow, HelpMessage, Oscillator, TutorialGame, TutorialModel|
 
 ## Main departments:
 * RecycleBin
