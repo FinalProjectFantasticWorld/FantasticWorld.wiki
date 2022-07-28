@@ -89,6 +89,9 @@ Supercyan Character Pack Free Sample
 | AudioManager| Manages the audio files for each level in the game|
 | Sound| A sound's module - contains the options to play the audio file in loops, adding effects like stereo, etc.|
 | **AutoSensitivityMouse**| Adjust the mouse's sensitivity to the average player, i.e. depends on the computer he plays on.|
+| LevelSelection| The player can play only the levels he has unlocked (finished successfully)|
+| NextLevel| Moves the player to the next level according to level's name|
+| OpenButton| Opens the shop|
 -----------------------------------------------------------------------------
 
 ### Interface
