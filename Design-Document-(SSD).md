@@ -87,12 +87,13 @@ Supercyan Character Pack Free Sample
 | TurnOffFire| The fire's timer|
 | Well| The fire's timer|
 | AudioManager| Manages the audio files for each level in the game|
-| Sound| A sound's module - contains the options to play the audio file in loops, adding effects like stereo, etc.|
+| Sound| A sound's model - contains the options to play the audio file in loops, adding effects like stereo, etc.|
 | **AutoSensitivityMouse**| Adjust the mouse's sensitivity to the average player, i.e. depends on the computer he plays on.|
 | LevelSelection| The player can play only the levels he has unlocked (finished successfully)|
 | NextLevel| Moves the player to the next level according to level's name|
 | OpenButton| Opens the shop|
 | TutorialGame| Changing the arrow's location and by that explains how to play the current level. Uses an array of TutorialModel|
+| TutorialModel| Contains all the relevant details in tutorial such as Collision, if it's NPC, text's message...|
 | TutorialModel| Contains all the relevant details in tutorial such as Collision, if it's NPC, text's message...|
 -----------------------------------------------------------------------------
 
