@@ -75,6 +75,7 @@ Supercyan Character Pack Free Sample
 | OnHand| Responsible to change the image GUI wheather the player holds an object (the image's object) or not (changing to "empty")|
 | PatrollerRegular| Gives an option for NPC to patroll across the map|
 | TalkToSomeone| The player is able to talk with the NPC and start dialog with him|
+| CollectAllTheObjects| This script checks wheather there are anymore objects to collect; if not - the player finishes the current stage he's at successfully.|
 -----------------------------------------------------------------------------
 
 ### Interface
