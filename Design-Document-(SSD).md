@@ -36,7 +36,7 @@ Supercyan Character Pack Free Sample
 | SimpleSampleCharacterControl | Displacement and animation of the actor. |
 | LookX | Rotate the player with the mouse only horizontally.|
 | LookY | Rotate the player with the mouse only vertically.|
-| TakeObject | Collision test with an object and collect it, then the corresponding bin for that object is marked as "open". Also checks for a collision with a tin - the object to be placed in the same tin will disappear from the side square and a point will be added to the player's cumulative score. |
+| TakeObject | Collision test with an object and collect it, then the corresponding bin for that object is marked as "open". Also checks for a collision with a bin - the object to be placed in the same tin will disappear from the side square and a point will be added to the player's cumulative score. |
 | CursorHiderStart | The function of this script is to hide the mouse from the screen while the player is playing.|
 | AddCoins| Adding coins according to the current amount the player has been earning. |
 | Patroller| The child travels the world - free walking/movement in the field of play |
@@ -98,6 +98,8 @@ Supercyan Character Pack Free Sample
 | DistanceArrow| Checks if the player has reached the destination. If yes - number of arrows is reduced by 1|
 | Shop| Enables purchases for the player according to the price, and cummulative amount of coins the player has earned|
 | ShopItem| After purchasing upgrade from the shop, the text's item is changing to "purchased", and the player won't be able to purchase same item again till it's used during the game.|
+| MangeTextScene| This text's message is shown at the beginning of the level and explains to the player what to do. |
+| MiniMapFollowCamera| Follows the player (relying on the player's head camera) |
 -----------------------------------------------------------------------------
 
 ### Interface
