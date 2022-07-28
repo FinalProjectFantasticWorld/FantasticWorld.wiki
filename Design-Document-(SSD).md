@@ -76,6 +76,7 @@ Supercyan Character Pack Free Sample
 | PatrollerRegular| Gives an option for NPC to patroll across the map|
 | TalkToSomeone| The player is able to talk with the NPC and start dialog with him|
 | CollectAllTheObjects| This script checks wheather there are anymore objects to collect; if not - the player finishes the current stage he's at successfully.|
+| Menu| Once the menu is opened, the cursor becomes visible and the game is paused. There is also an option to remove the cursor and continuing the game|
 -----------------------------------------------------------------------------
 
 ### Interface
