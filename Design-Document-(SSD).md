@@ -38,12 +38,7 @@ Supercyan Character Pack Free Sample
 | LookY | Rotate the player with the mouse only vertically.|
 | TakeObject | Collision test with an object and collect it, then the corresponding bin for that object is marked as "open". Also checks for a collision with a tin - the object to be placed in the same tin will disappear from the side square and a point will be added to the player's cumulative score. |
 | CursorHiderStart | The function of this script is to hide the mouse from the screen while the player is playing.|
-
-
-| Script name| Description
---- | --- |
 | AddCoins| Adding coins according to the current amount the player has been earning. |
-
 
 * We will describe the script that a computer player has /NPC – (Child):</u>
 
@@ -61,51 +56,12 @@ Supercyan Character Pack Free Sample
 | ChatContentMessages| Specific dialog between a player and NPC, also we can see at a given message who is talking. |
 | ChatInterface| Contains the next message and an option to exit the chat |
 | Conversation| Contains several dialogs |
-
-* We will describe the script that a waste object has (Garbage):</u>
-
-| Script name | Description
---- | --- |
 | TypeObject| Defines the type of waste|
-
-
-* We will describe the script that the object has in control of the game (Game Controller):</u>
-
-| Script name| Description
---- | --- |
 | GameController| Defines everything related to game loading: Restart, next level, exit, etc. |
-
-
-* We will describe the script that the recycle bin object has (Recycle Bin):</u>
-
-| Script name| Description
---- | --- |
-| RecycleBin| Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
-
-* We will describe the scripts of the recycle bin manager:</u>
-
-| Script name| Description
---- | --- |
+| RecycleBin| Recycle bin object; Describes the bin states (open or closed) and what type it is (plastic, organic, papers, etc.). |
 | RecycleBinManager| Contains the information of opened recycle bin (the one we want to put the object into) |
-
-* We will describe the script that the game time object has (Timer Game):</u>
-
-| Script name| Description
---- | --- |
 | TimerGame| A stopwatch that appears to the player. Defines the time a player has to go through the stage.|
-
-
-* We will describe the script that the object has "stores all objects" (CollectAllTheObjects):
-
-| Script name| Description
---- | --- |
 | CollectAllTheObjects | Checks if there are no more objects left in the game. If not left - the player moves on to the next stage |
-
-
-* We will describe the script that the "Main Menu" object has (MainMenu):</u>
-
-| Script name| Description
---- | --- |
 | MainMenu | Opening the login screen and displaying the buttons. You can select one of the options using the keyboard |
 
 ## **Skills**
@@ -113,13 +69,7 @@ Supercyan Character Pack Free Sample
 | Script name| Description
 --- | --- |
 | Skills| Activating skill according to player's choice |
-
-| Script name| Description
---- | --- |
 | Skill| Containing information on which skills exist (timer, speed boost) |
-
-| Script name| Description
---- | --- |
 | VisibleSkills| The player can see during the game which skills he has bought (available to use) |
 
 
