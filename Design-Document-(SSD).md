@@ -94,7 +94,7 @@ Supercyan Character Pack Free Sample
 | OpenButton| Opens the shop|
 | TutorialGame| Changing the arrow's location and by that explains how to play the current level. Uses an array of TutorialModel|
 | TutorialModel| Contains all the relevant details in tutorial such as Collision, if it's NPC, text's message...|
-| TutorialModel| Contains all the relevant details in tutorial such as Collision, if it's NPC, text's message...|
+| Oscillator| This scripts makes the arrow to float up and down (by basic trigonometry)|
 -----------------------------------------------------------------------------
 
 ### Interface
