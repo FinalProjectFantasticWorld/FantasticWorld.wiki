@@ -97,6 +97,7 @@ Supercyan Character Pack Free Sample
 | Oscillator| This scripts makes the arrow to float up and down (by basic trigonometry)|
 | DistanceArrow| Checks if the player has reached the destination. If yes - number of arrows is reduced by 1|
 | Shop| Enables purchases for the player according to the price, and cummulative amount of coins the player has earned|
+| ShopItem| After purchasing upgrade from the shop, the text's item is changing to "purchased", and the player won't be able to purchase same item again till it's used during the game.|
 -----------------------------------------------------------------------------
 
 ### Interface
