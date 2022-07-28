@@ -100,6 +100,7 @@ Supercyan Character Pack Free Sample
 | ShopItem| After purchasing upgrade from the shop, the text's item is changing to "purchased", and the player won't be able to purchase same item again till it's used during the game.|
 | MangeTextScene| This text's message is shown at the beginning of the level and explains to the player what to do. |
 | MiniMapFollowCamera| Follows the player (relying on the player's head camera) |
+| SpritePickUp| Once the player picked up an object, the UI knows how to react. |
 -----------------------------------------------------------------------------
 
 ### Interface
