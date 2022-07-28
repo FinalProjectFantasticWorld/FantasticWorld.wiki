@@ -70,6 +70,7 @@ Supercyan Character Pack Free Sample
 | LookAtPlayer| The player's POV|
 | LoseGame| What happens when you lose/win game|
 | OnHand| Responsible to change the image GUI wheather the player holds an object (the image's object) or not (changing to "empty")|
+| PatrollerRegular| Gives an option for NPC to patroll across the map|
 -----------------------------------------------------------------------------
 
 ### Interface
